@@ -1,0 +1,2 @@
+# Curated-website
+Landing page
